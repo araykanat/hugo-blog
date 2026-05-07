@@ -1,0 +1,4 @@
+baseURL = 'https://hugo-projem.vercel.app/' 
+languageCode = 'tr-tr'                      
+title = 'Aray ve Busenin Blog Sitesi'              
+theme = "congo"
